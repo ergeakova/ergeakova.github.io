@@ -1,0 +1,153 @@
+{
+ "schema": 2,
+ "language": "fi",
+ "updatedAt": "2026-11-15T19:07:33Z",
+ "epoch": "2026-04-01",
+ "series": {
+  "themehunt": [
+   {
+    "id": "000000",
+    "from": "2026-04-01",
+    "to": "2026-09-29",
+    "file": "themehunt/000000.ltr",
+    "sha256": "6387727e9143379cdd68519ad2a6f290e8cc6af05a94eab044eab539246db3f9",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000001",
+    "from": "2026-09-30",
+    "to": "2027-09-30",
+    "file": "themehunt/000001.ltr",
+    "sha256": "1ef429fb357cf8a4db1e6f6ef11cd1a5a3bd65033fc288aad0814926b60869db",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "themehunt/000002.ltr",
+    "sha256": "270bed6ca349c84c7de086c86256e8cf457fda831cb5ce84fb7c92b8702477b5",
+    "revision": 2,
+    "review": "pending"
+   }
+  ],
+  "hive": [
+   {
+    "id": "000000",
+    "from": "2026-04-01",
+    "to": "2026-09-29",
+    "file": "hive/000000.ltr",
+    "sha256": "6021f7bf19e31e2d41e1724e61078f1e7b0f3805cceab3e7fdcbd3bc294d19ec",
+    "revision": 2,
+    "review": "approved"
+   },
+   {
+    "id": "000001",
+    "from": "2026-09-30",
+    "to": "2027-09-30",
+    "file": "hive/000001.ltr",
+    "sha256": "a1169558a4d75fc2fb5318910244d3944445d53a584f6f9af2288bbf0dd800ed",
+    "revision": 2,
+    "review": "approved"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "hive/000002.ltr",
+    "sha256": "b9574f70733a02fbfefc77ae184b982ceb68cab7f400cc1536c0875d642cf3cb",
+    "revision": 2,
+    "review": "approved"
+   }
+  ],
+  "groups": [
+   {
+    "id": "000000",
+    "from": "2026-04-01",
+    "to": "2026-09-29",
+    "file": "groups/000000.ltr",
+    "sha256": "2c26d18e5616314ae30e384fba36bfc4ece4a8e1d7e1c2b3e58afcb3503447d2",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000001",
+    "from": "2026-09-30",
+    "to": "2027-09-30",
+    "file": "groups/000001.ltr",
+    "sha256": "e4310b56df0fec3c98ef303aeafbe1b8484b29b48d1c414a0c34044dbdab3a73",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "groups/000002.ltr",
+    "sha256": "987e1032011cc246e4c7d7662a8fa25152bbb0ca8c0bd7a7f9a31578294b1887",
+    "revision": 2,
+    "review": "pending"
+   }
+  ],
+  "mini": [
+   {
+    "id": "000000",
+    "from": "2026-04-01",
+    "to": "2026-09-29",
+    "file": "mini/000000.ltr",
+    "sha256": "3b71a14c3da1a1c1e5f442efdebf2b4a518e6978a5df3a46cacdf9f31cde351d",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000001",
+    "from": "2026-09-30",
+    "to": "2027-09-30",
+    "file": "mini/000001.ltr",
+    "sha256": "5dc11659ee278d221cc8d501bec32d14e0ad6b3f212e96f1d525d475f399b406",
+    "revision": 2,
+    "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "mini/000002.ltr",
+    "sha256": "e0ec30ffbc3d6ce780f009872d6e8ced415e5151cf8bc43865fcc6d987c56dfd",
+    "revision": 2,
+    "review": "pending"
+   }
+  ],
+  "five": [
+   {
+    "id": "000000",
+    "from": "2026-04-01",
+    "to": "2026-09-29",
+    "file": "five/000000.ltr",
+    "sha256": "96b3de358107abca2f1d64ba0b85f1212b83ca82a220ae2632aeff1faca562f7",
+    "revision": 2,
+    "review": "approved"
+   },
+   {
+    "id": "000001",
+    "from": "2026-09-30",
+    "to": "2027-09-30",
+    "file": "five/000001.ltr",
+    "sha256": "2703dda2a39392fc5c3271b513bc7de4cd8f601f7799ceb752cb931f049229d8",
+    "revision": 2,
+    "review": "approved"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "five/000002.ltr",
+    "sha256": "0c09db0fcad830ca823ca8cc07b8d9e47eb62d51258bb195d2d239396c63db84",
+    "revision": 2,
+    "review": "approved"
+   }
+  ]
+ }
+}

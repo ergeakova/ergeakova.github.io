@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "language": "en",
- "updatedAt": "2026-10-01T06:40:42Z",
+ "updatedAt": "2026-11-15T19:07:24Z",
  "epoch": "2026-04-01",
  "series": {
   "themehunt": [
@@ -20,6 +20,15 @@
     "to": "2027-09-30",
     "file": "themehunt/000001.ltr",
     "sha256": "167f46b2f837047a7155c2562a7b132d198b035e46de63f3072b1e90db491968",
+    "revision": 1,
+    "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "themehunt/000002.ltr",
+    "sha256": "304e3efb1f1b83cd390833e8d3782a7772519c89fc10da35470c329fda485662",
     "revision": 1,
     "review": "pending"
    }
@@ -42,6 +51,15 @@
     "sha256": "d4ce618d020e13032e9cc48f105988f00a0fd6f7518c6e62acedf30cc5205928",
     "revision": 1,
     "review": "approved"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "hive/000002.ltr",
+    "sha256": "fc80fdb66a98877738dbd2135903d067f3cdce815f812293693c95b1784a2218",
+    "revision": 1,
+    "review": "approved"
    }
   ],
   "groups": [
@@ -60,6 +78,15 @@
     "to": "2027-09-30",
     "file": "groups/000001.ltr",
     "sha256": "4a5e876f3423b6a07a73b4911216bf7c4f6d1f255ba82cb98ad983ca6e5e0f9c",
+    "revision": 1,
+    "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "groups/000002.ltr",
+    "sha256": "5aac5742aca5aea7954ce782311f501ed367d649eaef92ea349c5c07fcd5373a",
     "revision": 1,
     "review": "pending"
    }
@@ -82,6 +109,15 @@
     "sha256": "3e5bbe2b880c9d9fecb1b2ea5058a5c1a37449ca598d1f11562415a536c8778f",
     "revision": 1,
     "review": "pending"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "mini/000002.ltr",
+    "sha256": "2c0fa6158fcfec0716c17139e7e9200b3fc4f26f488d07dd9d70958124193cb3",
+    "revision": 1,
+    "review": "pending"
    }
   ],
   "five": [
@@ -100,6 +136,15 @@
     "to": "2027-09-30",
     "file": "five/000001.ltr",
     "sha256": "7d1d2fd83fc52f8b975b94378ecdefac93511cea73bc194e78820d53d446de16",
+    "revision": 1,
+    "review": "approved"
+   },
+   {
+    "id": "000002",
+    "from": "2027-10-01",
+    "to": "2027-12-31",
+    "file": "five/000002.ltr",
+    "sha256": "18917bd080a9e30ff05fceeea8ee9f64855221d1bc95a726855c2f38bd77ad8e",
     "revision": 1,
     "review": "approved"
    }
